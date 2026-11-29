@@ -15,7 +15,7 @@ concurrency:
 jobs:
   send:
     # Runs in your copy of the template, not in the template repo itself
-    if: github.repository != 'nestdaddy/news-digest-bot'
+    if: github.repository != 'nestdaddy-ai/news-digest-bot' && github.repository != 'nestdaddy/news-digest-bot'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
